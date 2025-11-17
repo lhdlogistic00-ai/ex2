@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="616" height="320" viewBox="0 0 616 320">
+  <style type="text/css"><![CDATA[
+    text { font-family: Arial, Helvetica, sans-serif; fill: #222 }
+    .label { font-size: 12px; }
+    .axis { stroke: #888; stroke-width: 1 }
+    .bar { fill: #2a6f97 }
+  ]]></style>
+
+  <!-- Title -->
+  <text x="20" y="14" font-size="18" font-weight="bold">Mesures météo - 2006-01-01</text>
+  <text x="20" y="34" class="label">Source: Observatoire Casablanca</text>
+
+  <!-- horizontal axis line -->
+  <line x1="20" y1="260" x2="606" y2="260" class="axis"/>
+
+  <!-- y-axis ticks and labels -->
+  <line x1="14" y1="200" x2="20" y2="200" class="axis"/>
+  <text x="10" y="204" text-anchor="end" class="label">10</text>
+  <line x1="14" y1="140" x2="20" y2="140" class="axis"/>
+  <text x="10" y="144" text-anchor="end" class="label">20</text>
+  <line x1="14" y1="80" x2="20" y2="80" class="axis"/>
+  <text x="10" y="84" text-anchor="end" class="label">30</text>
+  <line x1="14" y1="20" x2="20" y2="20" class="axis"/>
+  <text x="10" y="24" text-anchor="end" class="label">40</text>
+
+  <!-- Bars -->
+  <!-- Casa (22) -->
+  <g transform="translate(20,0)">
+    <rect class="bar" x="0" y="260" width="60" height="0">
+      <animate attributeName="height" from="0" to="132" dur="800ms" begin="0s" fill="freeze" />
+      <animate attributeName="y" from="260" to="128" dur="800ms" begin="0s" fill="freeze" />
+    </rect>
+    <text x="30" y="122" text-anchor="middle" class="label">22°C</text>
+    <text x="30" y="278" text-anchor="middle" class="label">Casa</text>
+  </g>
+
+  <!-- Rabat (20) -->
+  <g transform="translate(92,0)">
+    <rect class="bar" x="0" y="260" width="60" height="0">
+      <animate attributeName="height" from="0" to="120" dur="800ms" begin="0s" fill="freeze" />
+      <animate attributeName="y" from="260" to="140" dur="800ms" begin="0s" fill="freeze" />
+    </rect>
+    <text x="30" y="134" text-anchor="middle" class="label">20°C</text>
+    <text x="30" y="278" text-anchor="middle" class="label">Rabat</text>
+  </g>
+
+  <!-- Fes (18) -->
+  <g transform="translate(164,0)">
+    <rect class="bar" x="0" y="260" width="60" height="0">
+      <animate attributeName="height" from="0" to="108" dur="800ms" begin="0s" fill="freeze" />
+      <animate attributeName="y" from="260" to="152" dur="800ms" begin="0s" fill="freeze" />
+    </rect>
+    <text x="30" y="146" text-anchor="middle" class="label">18°C</text>
+    <text x="30" y="278" text-anchor="middle" class="label">Fes</text>
+  </g>
+
+  <!-- Oujda (19) -->
+  <g transform="translate(236,0)">
+    <rect class="bar" x="0" y="260" width="60" height="0">
+      <animate attributeName="height" from="0" to="114" dur="800ms" begin="0s" fill="freeze" />
+      <animate attributeName="y" from="260" to="146" dur="800ms" begin="0s" fill="freeze" />
+    </rect>
+    <text x="30" y="140" text-anchor="middle" class="label">19°C</text>
+    <text x="30" y="278" text-anchor="middle" class="label">Oujda</text>
+  </g>
+
+  <!-- Tanger (25) -->
+  <g transform="translate(308,0)">
+    <rect class="bar" x="0" y="260" width="60" height="0">
+      <animate attributeName="height" from="0" to="150" dur="800ms" begin="0s" fill="freeze" />
+      <animate attributeName="y" from="260" to="110" dur="800ms" begin="0s" fill="freeze" />
+    </rect>
+    <text x="30" y="104" text-anchor="middle" class="label">25°C</text>
+    <text x="30" y="278" text-anchor="middle" class="label">Tanger</text>
+  </g>
+
+  <!-- Marrakech (28) -->
+  <g transform="translate(380,0)">
+    <rect class="bar" x="0" y="260" width="60" height="0">
+      <animate attributeName="height" from="0" to="168" dur="800ms" begin="0s" fill="freeze" />
+      <animate attributeName="y" from="260" to="92" dur="800ms" begin="0s" fill="freeze" />
+    </rect>
+    <text x="30" y="86" text-anchor="middle" class="label">28°C</text>
+    <text x="30" y="278" text-anchor="middle" class="label">Marrakech</text>
+  </g>
+
+  <!-- Ouarzazat (29) -->
+  <g transform="translate(452,0)">
+    <rect class="bar" x="0" y="260" width="60" height="0">
+      <animate attributeName="height" from="0" to="174" dur="800ms" begin="0s" fill="freeze" />
+      <animate attributeName="y" from="260" to="86" dur="800ms" begin="0s" fill="freeze" />
+    </rect>
+    <text x="30" y="80" text-anchor="middle" class="label">29°C</text>
+    <text x="30" y="278" text-anchor="middle" class="label">Ouarzazat</text>
+  </g>
+
+  <!-- Agadir (20) -->
+  <g transform="translate(524,0)">
+    <rect class="bar" x="0" y="260" width="60" height="0">
+      <animate attributeName="height" from="0" to="120" dur="800ms" begin="0s" fill="freeze" />
+      <animate attributeName="y" from="260" to="140" dur="800ms" begin="0s" fill="freeze" />
+    </rect>
+    <text x="30" y="134" text-anchor="middle" class="label">20°C</text>
+    <text x="30" y="278" text-anchor="middle" class="label">Agadir</text>
+  </g>
+
+</svg>
